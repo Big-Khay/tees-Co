@@ -19,3 +19,9 @@
 @media(prefers-reduced-motion:reduce){.wa-launch,.wa-panel{transition:none!important;animation:none!important}}
 .wa-compose{display:flex;flex-direction:column;gap:10px}.wa-compose label{color:var(--forest);font-size:.8rem;font-weight:800}.wa-compose textarea{width:100%;min-height:112px;resize:vertical;border:1px solid #cbd8cc;border-radius:9px;background:white;color:var(--ink);padding:13px;line-height:1.5;font-size:.94rem;box-shadow:0 1px 3px #142b2209}.wa-compose .wa-send{margin:0;justify-content:center;border-radius:7px}.wa-compose .wa-send:disabled{opacity:.45;cursor:not-allowed;transform:none}.wa-compose .wa-send svg{flex-shrink:0}.wa-compose .wa-send:not(:disabled):hover{background:#0d6740}
 .wa-starters{display:flex;flex-wrap:wrap;gap:7px}.wa-starter{padding:7px 10px;border-radius:20px;border:1px solid #b4cdb9;background:#fff;color:#176447;font-size:.74rem;font-weight:750;line-height:1.25}.wa-starter:hover{background:#e2f0df}
+/* Photographic colour variants: one square tile per garment/colour. */
+.product-img{aspect-ratio:1;background:#dedbd5;min-width:0}
+.photo-variant{width:100%;height:100%;background-repeat:no-repeat;background-color:#dedbd5;display:block}
+.photo-variant:focus{outline:none}
+.product,.product-copy{min-width:0}
+@media(max-width:480px){.product-grid{grid-template-columns:1fr;gap:17px}.product-copy{padding:18px}.product h3{font-size:1.28rem}.product-spec{font-size:.83rem}.product-spec div{grid-template-columns:80px 1fr;gap:6px}.swatch{width:30px;height:30px}.swatches{gap:12px}.product .btn{font-size:.88rem}}
