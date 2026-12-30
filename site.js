@@ -3,9 +3,9 @@
  const menu=document.querySelector('.mobile-toggle'),nav=document.querySelector('.navlinks');
  if(menu&&nav)menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close':'Menu';});
  const dialog=document.querySelector('#portfolioNotice');
- if(dialog){let accepted=false;try{accepted=sessionStorage.getItem('teesPortfolioAcceptedV9')==='1';}catch(e){}
+ if(dialog){let accepted=false;try{accepted=sessionStorage.getItem('teesPortfolioAcceptedV11')==='1';}catch(e){}
  if(!accepted&&typeof dialog.showModal==='function')dialog.showModal();
- document.querySelector('#enterConcept').addEventListener('click',()=>{try{sessionStorage.setItem('teesPortfolioAcceptedV9','1');}catch(e){}dialog.close();});
+ document.querySelector('#enterConcept').addEventListener('click',()=>{try{sessionStorage.setItem('teesPortfolioAcceptedV11','1');}catch(e){}dialog.close();});
  dialog.addEventListener('cancel',e=>e.preventDefault());}
 })();
 
