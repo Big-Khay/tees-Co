@@ -24,8 +24,8 @@ function makeCard(item){
  const label=document.createElement('p');label.className='swatch-description';label.setAttribute('aria-live','polite');
  const swatches=document.createElement('div');swatches.className='swatches';swatches.setAttribute('role','group');swatches.setAttribute('aria-label','Colour previews for '+item.n);
  const reset=document.createElement('button');reset.type='button';reset.className='photo-reset';reset.textContent='Original';reset.title='Show original catalogue photo';
- const buy=document.createElement('a');buy.className='btn';buy.textContent='Order Now ↗';buy.href=item.url;buy.target='_blank';buy.rel='noopener noreferrer';
- const action=document.createElement('a');action.className='text-link enquiry-small';action.textContent='Prepare enquiry →';
+ const buy=document.createElement('a');buy.className='btn';buy.textContent='Order Now';buy.href=item.url;buy.target='_blank';buy.rel='noopener noreferrer';
+ const action=document.createElement('a');action.className='text-link enquiry-small';action.textContent='Prepare enquiry';
  function update(){
   const chosen=selected.get(item.n);media.replaceChildren(photo(item,chosen));
   label.textContent=chosen?chosen+' selected':'Choose a colour to preview';
